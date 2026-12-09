@@ -96,8 +96,7 @@ private: System::Void button3_Click(System::Object^ sender, System::EventArgs^ e
 ---
  
 ## Результат роботи програми
- 
-*(вставити скриншоти)*
+
  
 1. Заповнення черги випадковими числами:
  
